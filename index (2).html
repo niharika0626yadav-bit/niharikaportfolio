@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Niharika Yadav — Aspiring Data Scientist</title>
+<meta name="description" content="Portfolio of Niharika Yadav, a B.Tech Biotechnology student at LPU exploring data science, research and innovation." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --primary:#2563eb; --primary-2:#3b82f6; --soft:#f1f5f9;
+    --grad:linear-gradient(135deg,#2563eb,#60a5fa);
+    --shadow:0 10px 30px -10px rgba(37,99,235,.25);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Inter',system-ui,sans-serif;color:var(--fg);background:var(--bg);line-height:1.6}
+  h1,h2,h3,h4{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.2;margin:0 0 .5em}
+  a{color:var(--primary);text-decoration:none}
+  img{max-width:100%;display:block}
+  .container{max-width:1140px;margin:0 auto;padding:0 1.25rem}
+  section{padding:6rem 0}
+  .eyebrow{display:inline-block;color:var(--primary);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin-bottom:.75rem}
+  .h-title{font-size:clamp(1.75rem,3vw,2.5rem);margin-bottom:.5rem}
+  .lead{color:var(--muted);max-width:640px}
+
+  /* Navbar */
+  .nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{font-family:'Plus Jakarta Sans';font-weight:800;font-size:1.15rem}
+  .brand span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .nav ul{display:flex;gap:1.75rem;list-style:none;margin:0;padding:0}
+  .nav ul a{color:var(--fg);font-weight:500;font-size:.95rem}
+  .nav ul a:hover{color:var(--primary)}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;cursor:pointer;border:none;transition:transform .2s,box-shadow .2s}
+  .btn-primary{background:var(--grad);color:#fff;box-shadow:var(--shadow)}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-outline{background:transparent;color:var(--fg);border:1px solid var(--line)}
+  .btn-outline:hover{border-color:var(--primary);color:var(--primary)}
+  .menu-btn{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer}
+
+  /* Hero */
+  .hero{padding:9rem 0 5rem;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#dbeafe,transparent 50%),radial-gradient(circle at 80% 80%,#e0e7ff,transparent 50%)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800}
+  .hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.tag{font-size:1.15rem;color:var(--muted);margin:1rem 0 2rem;max-width:520px}
+  .hero .cta{display:flex;gap:1rem;flex-wrap:wrap}
+  .stats{display:flex;gap:2rem;margin-top:3rem;flex-wrap:wrap}
+  .stat strong{font-family:'Plus Jakarta Sans';font-size:1.7rem;color:var(--primary);display:block}
+  .stat small{color:var(--muted)}
+  .hero-img-wrap{position:relative;display:flex;justify-content:center}
+  .hero-img-wrap::before{content:'';position:absolute;inset:0;background:var(--grad);border-radius:50%;filter:blur(60px);opacity:.35;animation:pulse 6s ease-in-out infinite}
+  .hero-img{position:relative;width:340px;height:340px;border-radius:50%;object-fit:cover;border:6px solid #fff;box-shadow:var(--shadow)}
+  .float-card{position:absolute;background:#fff;padding:.75rem 1rem;border-radius:14px;box-shadow:var(--shadow);font-weight:600;font-size:.9rem;display:flex;align-items:center;gap:.5rem}
+  .float-card.fc1{top:10%;left:-10px}
+  .float-card.fc2{bottom:15%;right:-10px}
+  .float-card small{display:block;color:var(--muted);font-weight:400;font-size:.75rem}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+
+  /* Sections */
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.75rem;transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .card h3{font-size:1.15rem}
+  .card p{color:var(--muted);margin:0;font-size:.95rem}
+  .icon{width:42px;height:42px;border-radius:12px;background:var(--soft);color:var(--primary);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;font-size:1.2rem;font-weight:700}
+
+  /* Skills */
+  .skill{margin-bottom:1rem}
+  .skill-head{display:flex;justify-content:space-between;font-weight:500;margin-bottom:.4rem;font-size:.95rem}
+  .bar{height:8px;background:var(--soft);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--grad);border-radius:99px;transition:width 1s}
+
+  /* Portfolio */
+  .tag{display:inline-block;background:var(--soft);color:var(--primary);padding:.25rem .7rem;border-radius:99px;font-size:.75rem;font-weight:600;margin-right:.4rem;margin-bottom:.4rem}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:2.5rem}
+  form{display:grid;gap:1rem}
+  input,textarea{width:100%;padding:.85rem 1rem;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+  input:focus,textarea:focus{outline:none;border-color:var(--primary)}
+  textarea{min-height:140px;resize:vertical}
+
+  footer{padding:2rem 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.9rem}
+
+  /* Responsive */
+  @media(max-width:860px){
+    .nav ul{display:none}
+    .menu-btn{display:block}
+    .hero-grid,.grid-2,.grid-3,.grid-4,.contact-grid{grid-template-columns:1fr}
+    .hero{padding-top:7rem}
+    .hero-img{width:260px;height:260px}
+    section{padding:4rem 0}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <div class="brand">Niharika<span>.</span></div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#portfolio">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-primary">Let's Talk</a>
+    <button class="menu-btn" onclick="document.querySelector('.nav ul').style.display=document.querySelector('.nav ul').style.display==='flex'?'none':'flex'">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Aspiring Data Scientist</span>
+      <h1>Hi, I'm <span>Niharika Yadav</span></h1>
+      <p class="tag">B.Tech Biotechnology student at LPU, blending biology with data to build a future in data science.</p>
+      <div class="cta">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>9.0</strong><small>CGPA Sem 1</small></div>
+        <div class="stat"><strong>2029</strong><small>Expected Grad</small></div>
+        <div class="stat"><strong>3+</strong><small>Projects</small></div>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <img src="niharika.png" alt="Niharika Yadav" class="hero-img" />
+      <div class="float-card fc1">🎓 <div>9.0 CGPA<small>First Semester</small></div></div>
+      <div class="float-card fc2">📊 <div>Data Science<small>Future Goal</small></div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <span class="eyebrow">About Me</span>
+    <h2 class="h-title">Curious mind, driven by data</h2>
+    <p class="lead">I'm a first-year B.Tech Biotechnology student at Lovely Professional University with a deep interest in data analysis. I enjoy connecting biology, technology, and data to solve real problems.</p>
+    <div class="grid-4" style="margin-top:2.5rem">
+      <div class="card"><div class="icon">🎓</div><h3>Education</h3><p>B.Tech Biotechnology, LPU (2025–2029)</p></div>
+      <div class="card"><div class="icon">🏆</div><h3>Achievement</h3><p>9.0 CGPA in first semester</p></div>
+      <div class="card"><div class="icon">🔬</div><h3>Research</h3><p>Patent project in development</p></div>
+      <div class="card"><div class="icon">📊</div><h3>Focus</h3><p>Aspiring Data Scientist</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:var(--soft)">
+  <div class="container">
+    <span class="eyebrow">Skills</span>
+    <h2 class="h-title">What I'm building expertise in</h2>
+    <div class="grid-2" style="margin-top:2.5rem">
+      <div class="card">
+        <h3>Programming & Data</h3>
+        <div class="skill"><div class="skill-head"><span>Python</span><span>75%</span></div><div class="bar"><i style="width:75%"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>SQL</span><span>65%</span></div><div class="bar"><i style="width:65%"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>Excel / Sheets</span><span>85%</span></div><div class="bar"><i style="width:85%"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>Data Visualization</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+      </div>
+      <div class="card">
+        <h3>Lab & Soft Skills</h3>
+        <div class="skill"><div class="skill-head"><span>Biotechnology Lab Skills</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>Research & Analysis</span><span>78%</span></div><div class="bar"><i style="width:78%"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>Communication</span><span>88%</span></div><div class="bar"><i style="width:88%"></i></div></div>
+        <div class="skill"><div class="skill-head"><span>Problem Solving</span><span>82%</span></div><div class="bar"><i style="width:82%"></i></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
+    <span class="eyebrow">Projects</span>
+    <h2 class="h-title">Selected work & ideas</h2>
+    <div class="grid-3" style="margin-top:2.5rem">
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Kishan Sathi App</h3>
+        <p>An app concept supporting farmers with data-driven crop guidance.</p>
+        <div style="margin-top:1rem"><span class="tag">App</span><span class="tag">AgriTech</span></div>
+      </div>
+      <div class="card">
+        <div class="icon">🚪</div>
+        <h3>Smart Gate Opener</h3>
+        <p>Automation project using sensors for hands-free entry.</p>
+        <div style="margin-top:1rem"><span class="tag">IoT</span><span class="tag">Hardware</span></div>
+      </div>
+      <div class="card">
+        <div class="icon">💡</div>
+        <h3>Patent Project</h3>
+        <p>An innovative idea currently being developed for patent filing.</p>
+        <div style="margin-top:1rem"><span class="tag">Research</span><span class="tag">Innovation</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" style="background:var(--soft)">
+  <div class="container">
+    <span class="eyebrow">Certifications</span>
+    <h2 class="h-title">Continuous learning</h2>
+    <div class="grid-4" style="margin-top:2.5rem">
+      <div class="card"><div class="icon">📜</div><h3>Python Basics</h3><p>2024</p></div>
+      <div class="card"><div class="icon">📜</div><h3>Data Analysis</h3><p>2024</p></div>
+      <div class="card"><div class="icon">📜</div><h3>Biotech Workshop</h3><p>2025</p></div>
+      <div class="card"><div class="icon">📜</div><h3>Communication</h3><p>2024</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h2 class="h-title">Let's connect</h2>
+    <div class="contact-grid" style="margin-top:2.5rem">
+      <div>
+        <div class="card" style="margin-bottom:1rem"><div class="icon">✉️</div><h3>Email</h3><p><a href="mailto:niharika0626yadav@gmail.com">niharika0626yadav@gmail.com</a></p></div>
+        <div class="card" style="margin-bottom:1rem"><div class="icon">in</div><h3>LinkedIn</h3><p><a href="http://linkedin.com/in/niharika-yadav-a6a211371" target="_blank">View Profile</a></p></div>
+        <div class="card"><div class="icon">gh</div><h3>GitHub</h3><p><a href="https://github.com/niharika0626yadav-bit" target="_blank">@niharika0626yadav-bit</a></p></div>
+      </div>
+      <div class="card">
+        <h3>Send a message</h3>
+        <form onsubmit="event.preventDefault();alert('Thanks! I will get back to you soon.');this.reset()">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" required></textarea>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© 2025 Niharika Yadav · Built with curiosity & data</div>
+</footer>
+
+</body>
+</html>
